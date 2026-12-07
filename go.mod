@@ -3,7 +3,7 @@ module github.com/b1ts23/xray-easy-cascade
 go 1.26.11
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
